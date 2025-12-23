@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DJoz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+
+    <!-- LOGO -->
+    <a class="navbar-brand fw-bold" href="#">BTS</a>
+
+    <!-- TOGGLER (mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- MENU -->
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      <!-- CENTER MENU -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Discography</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Tours</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Videos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+
+      <!-- RIGHT ICONS -->
+      <div class="d-flex gap-3">
+        <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+         <a href="#" class="text-white"><i class="fab fa-dribbble"></i></a>
+    </div>
+
+    </div>
+  </div>
+</nav>
+ <!-- HERO SECTION -->
+<section class="hero d-flex position-relative">
+  <div class="container text-center text-white">
+    <p class="text-uppercase small">New Single</p>
+
+    <h1 class="display-4">Feel the heart beats</h1>
+
+    <p class="hero-desc">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua.
+    </p>
+
+   <div class="play-btn" onclick="openVideo()">▶</div>
+
+
+  </div>
+  <div class="wave">
+  <svg viewBox="0 0 1440 140" preserveAspectRatio="none">
+    <path
+      d="
+        M0,100
+        L620,100
+        Q10,3 830,100
+        L1440,100
+        L1440,140
+        L0,140
+        Z
+      "
+      fill="#ffffff"
+    />
+  </svg>
+</div>
+<div class="scroll-down">
+  <i class="bi bi-chevron-double-down"></i>
+</div>
+</section>
+<!-- VIDEO MODAL -->
+<div id="videoModal" class="video-modal">
+  <div class="video-content">
+    <span class="close-btn" onclick="closeVideo()">✕</span>
+
+<video
+  id="videoFrame"
+  controls
+  autoplay
+  style="width:100%; height:100%;">
+  <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+  Your browser does not support video.
+</video>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<section class="container my-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="fw-bold">UPCOMING EVENTS</h2>
+    <div>
+      <button class="btn btn-light" data-bs-target="#eventCarousel" data-bs-slide="prev">
+        ❮
+      </button>
+      <button class="btn btn-light" data-bs-target="#eventCarousel" data-bs-slide="next">
+        ❯
+      </button>
+    </div>
+  </div>
+
+  <div id="eventCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active">
+        <div class="row g-4">
+
+          <div class="col-md-4">
+            <div class="card shadow">
+              <img src="https://picsum.photos/400/300?1" class="card-img-top">
+              <div class="card-body text-center">
+                <span class="badge bg-purple mb-2">Dec 15, 2019</span>
+                <h5>David Guetta Miami Ultra</h5>
+                <p class="text-muted">Berlin, Germany</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card shadow">
+              <img src="https://picsum.photos/400/300?2" class="card-img-top">
+              <div class="card-body text-center">
+                <span class="badge bg-purple mb-2">Dec 15, 2019</span>
+                <h5>David Guetta Miami Ultra</h5>
+                <p class="text-muted">Berlin, Germany</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card shadow">
+              <img src="https://picsum.photos/400/300?3" class="card-img-top">
+              <div class="card-body text-center">
+                <span class="badge bg-purple mb-2">Dec 15, 2019</span>
+                <h5>David Guetta Miami Ultra</h5>
+                <p class="text-muted">Berlin, Germany</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+<div class="carousel-item">
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="https://picsum.photos/400/300?4" class="card-img-top">
+        <div class="card-body text-center">
+          <span class="badge bg-purple mb-2">Jan 10, 2020</span>
+          <h5>Music Festival</h5>
+          <p class="text-muted">Paris, France</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="https://picsum.photos/400/300?5" class="card-img-top">
+        <div class="card-body text-center">
+          <span class="badge bg-purple mb-2">Jan 11, 2020</span>
+          <h5>Night Concert</h5>
+          <p class="text-muted">London, UK</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="https://picsum.photos/400/300?6" class="card-img-top">
+        <div class="card-body text-center">
+          <span class="badge bg-purple mb-2">Jan 12, 2020</span>
+          <h5>DJ Party</h5>
+          <p class="text-muted">Rome, Italy</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- repeat cards -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="dj-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+<div class="col-md-6 position-relative text-center">
+  <div class="image-box">
+  <!-- Purple shapes -->
+  <div class="shape shape-1"></div>
+  <div class="shape shape-2"></div>
+  <div class="shape shape-3"></div>
+<div class="artist-img">
+  <img src="images/mic-Picsart-BackgroundRemover.jpg" alt="DJ">
+</div>
+
+</div>
+</div>
+<div class="col-md-6">
+  <h2 class="dj-title  dj-watermark"></h2>
+  <h2 class="dj-title">DJ ALEXANDRA RUD</h2>
+
+  <p class="dj-text">
+    DJ Rainflow knows how to move your mind, body and soul by delivering
+    tracks that stand out from the norm.
+  </p>
+
+
+  <button class="btn btn-purple px-4 py-2">
+    CONTACT ME
+  </button>
+</div>
+<section class="dj-services">
+  <div class="container-fluid">
+    <div class="row g-0">
+      
+      <!-- LEFT IMAGE PART -->
+      <div class="col-md-6 image-side">
+        <div class="play-btn1" onclick="openVideo2()">
+  <i class="fas fa-play"></i>
+</div>
+
+      <span class="close-btn" onclick="closeVideo2()">✕</span>
+
+
+      </div>
+      <div id="video2" class="video-modal">
+        <div class="vid">
+          <span class="close-btn" onclick="closeVideo2()">✕</span>
+          <video
+  id="videoFrame2"
+  controls
+  autoplay
+  style="width:100%; height:100%;">
+  <source src=https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+ type="video/mp4">
+  Your browser does not support video.
+</video>
+        </div>
+      </div>
+
+
+      <!-- RIGHT CARDS PART -->
+      <div class="col-md-6 services-side">
+        <div class="row g-0">
+
+          <div class="col-md-6 service-box">
+            <div class="icon">💜</div>
+            <h4>Wedding</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+
+          <div class="col-md-6 service-box dark">
+            <div class="icon">🍸</div>
+            <h4>Clubs and bar</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+
+          <div class="col-md-6 service-box dark">
+            <div class="icon">🎉</div>
+            <h4>Corporate events</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+
+          <div class="col-md-6 service-box">
+            <div class="icon">🎧</div>
+            <h4>DJ lessons</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<script>
+/* ---------- FIRST VIDEO ---------- */
+function openVideo() {
+  document.getElementById("videoModal").style.display = "flex";
+  const v1 = document.getElementById("videoFrame");
+  v1.play();
+}
+
+function closeVideo() {
+  const v1 = document.getElementById("videoFrame");
+  v1.pause();
+  v1.currentTime = 0;
+  document.getElementById("videoModal").style.display = "none";
+}
+
+/* ---------- SECOND VIDEO ---------- */
+function openVideo2() {
+  document.getElementById("video2").style.display = "flex";
+  const v2 = document.getElementById("videoFrame2");
+  v2.play();
+}
+
+function closeVideo2() {
+  const v2 = document.getElementById("videoFrame2");
+  v2.pause();
+  v2.currentTime = 0;
+  document.getElementById("video2").style.display = "none";
+}
+</script>
+<section class="latest-tracks py-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- LEFT SIDE -->
+      <div class="col-md-6">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h2 class="fw-bold">LATEST TRACKS</h2>
+         
+        </div>
+
+        <!-- ONLY THIS PART SCROLLS -->
+        <div class="track-scroll">
+
+          <!-- TRACK START -->
+          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>IDOL</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>
+                    <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>BOY WITH LUV</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>I NEED YOU</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>LIFE GOES ON</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>BEST OF ME</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>MIC DROP</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>RUN BTS</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>FIRE</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>AIRPLANE PT2</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>DNA</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>FIRE</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>BULLETPROOF</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>          <div class="track">
+            <button class="play-circle" onclick="playSong(this)">▶</button>
+            <div class="track-info">
+              <h6>FOR YOU</h6>
+              <div class="track-bar">
+                <span class="current">00:00</span>
+                <div class="progress">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="duration">--:--</span>
+                <i class="fas fa-volume-up"></i>
+              </div>
+              <audio src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+            </div>
+          </div>
+
+          <!-- COPY THIS TRACK DIV FOR MORE SONGS -->
+          <!-- (I kept ONE here to keep it clean) -->
+
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE IMAGE (NOT SCROLLING) -->
+      <div class="col-md-6 tracks-right">
+         <button class="btn btn-outline-purple" style="margin-left: 450px;margin-bottom: 45px;">VIEW ALL TRACKS</button>
+        <img src="images/confe1.jpg" style="width:100%; height:400px; object-fit:cover;">
+      </div>
+
+    </div>
+  </div>
+</section>
+</section>
+
+<script>
+let currentAudio = null;
+let currentButton = null;
+let currentProgress = null;
+let currentTimeEl = null;
+
+function playSong(btn) {
+  const track = btn.closest('.track');
+  const audio = track.querySelector('audio');
+  const current = track.querySelector('.current');
+  const duration = track.querySelector('.duration');
+ const progress = track.querySelector('.progress-fill');
+
+  if (!audio) return;
+
+  // STOP PREVIOUS
+  if (currentAudio && currentAudio !== audio) {
+    currentAudio.pause();
+    currentAudio.currentTime = 0;
+    if (currentButton) currentButton.textContent = '▶';
+    if (currentProgress) currentProgress.style.width = '0%';
+    if (currentTimeEl) currentTimeEl.textContent = '00:00';
+  }
+
+  // PLAY / PAUSE
+  if (audio.paused) {
+    audio.play();
+    btn.textContent = '❚❚';
+    currentAudio = audio;
+    currentButton = btn;
+    currentProgress = progress;
+    currentTimeEl = current;
+  } else {
+    audio.pause();
+    btn.textContent = '▶';
+    return;
+  }
+
+  // DURATION
+  audio.onloadedmetadata = () => {
+    duration.textContent = formatTime(audio.duration);
+  };
+
+  // TIME UPDATE
+  audio.ontimeupdate = () => {
+    const percent = (audio.currentTime / audio.duration) * 100;
+    progress.style.width = percent + '%';
+    current.textContent = formatTime(audio.currentTime);
+  };
+
+  // END
+  audio.onended = () => {
+    btn.textContent = '▶';
+    progress.style.width = '0%';
+    current.textContent = '00:00';
+  };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${m}:${s < 10 ? '0' + s : s}`;
+}
+</script>
+
+<script>
+function openVideo() {
+  const modal = document.getElementById("videoModal");
+  const video = document.getElementById("videoPlayer");
+  modal.style.display = "flex";
+  video.currentTime = 0;
+  video.play();
+}
+
+function closeVideo() {
+  const modal = document.getElementById("videoModal");
+  const video = document.getElementById("videoPlayer");
+  video.pause();
+  modal.style.display = "none";
+}
+</script>
+  <div class="yt-wrapper">
+<div class="yt-card" onclick="openVideo('https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4')">
+  <div class="yt-thumb">
+    <img src="images/bs.jpg" alt="video thumbnail">
+    <span class="yt-play">▶</span>
+  </div>
+  <p class="yt-title">Melon Music Awards (MMA) 2019</p>
+</div>
+<div class="yt-card" onclick="openVideo('https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4')">
+  <div class="yt-thumb">
+    <img src="images/jin.jpg" alt="video thumbnail">
+    <span class="yt-play">▶</span>
+  </div>
+  <p class="yt-title">Billboard Music Awards (BBMAs) 2019</p>
+</div>
+<div class="yt-card" onclick="openVideo('https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4')">
+  <div class="yt-thumb">
+    <img src="images/jh.jpg" alt="video thumbnail">
+    <span class="yt-play">▶</span>
+  </div>
+  <p class="yt-title">Golden Disc Awards (GDA) 2019</p>
+</div>
+</div>
+
+<script>
+  function openVideo() {
+    document.getElementById("videoModal").style.display = "flex";
+    document.getElementById("myVideo").play();
+  }
+
+  function closeVideo() {
+    document.getElementById("videoModal").style.display = "none";
+    document.getElementById("myVideo").pause();
+    document.getElementById("myVideo").currentTime = 0;
+  }
+</script>
+<!-- FULL WIDTH FESTIVAL SECTION -->
+<section class="festival-section">
+  <div class="festival-content">
+    <h1 class="festival-title">Tomorrowland 2020</h1>
+    <p class="festival-subtitle">MUSIC FESTIVAL START IN</p>
+
+    <div class="festival-timer">
+      <div><span id="days">12</span><small>DAYS</small></div>
+      <div><span id="hours">08</span><small>HOURS</small></div>
+      <div><span id="minutes">48</span><small>MINUTES</small></div>
+      <div><span id="seconds">47</span><small>SECONDS</small></div>
+    </div>
+
+    <button class="festival-btn">BUY TICKETS</button>
+  </div>
+
+ 
+</section>
+
+<script>
+const targetDate = new Date("2026-01-01").getTime();
+
+setInterval(() => {
+  const now = new Date().getTime();
+  const diff = targetDate - now;
+
+  if (diff < 0) return;
+
+  document.getElementById("days").innerText = Math.floor(diff / (1000*60*60*24));
+  document.getElementById("hours").innerText = Math.floor((diff / (1000*60*60)) % 24);
+  document.getElementById("minutes").innerText = Math.floor((diff / (1000*60)) % 60);
+  document.getElementById("seconds").innerText = Math.floor((diff / 1000) % 60);
+}, 1000);
+</script>
+<footer class="site-footer">
+  <div class="footer-wave"></div>
+
+  <div class="footer-content">
+    <!-- LEFT -->
+    <div class="footer-box">
+      <div class="footer-item">
+        <span>📞</span>
+        <div>
+          <p class="label">Phone</p>
+          <p>1-677-124-44227</p>
+        </div>
+      </div>
+
+      <div class="footer-item">
+        <span>✉️</span>
+        <div>
+          <p class="label">Email</p>
+          <p>DJ.Music@gmail.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CENTER -->
+    <div class="footer-box center">
+      <h2>DJOZ</h2>
+      <div class="socials">
+        <span>f</span>
+        <span>t</span>
+        <span>i</span>
+        <span>🌐</span>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-box">
+      <h3>Stay With me</h3>
+      <div class="subscribe">
+        <input type="email" placeholder="Email">
+        <button>➤</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="copyright">
+    Copyright © 2025 All rights reserved
+  </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,782 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.hero {
+  position: relative;
+  height: 120vh;
+  background:
+    linear-gradient(rgba(48, 38, 194, 0.7), rgba(20, 8, 61, 0.7)),
+    url('images/1.jpg');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  justify-content: center;
+  align-items:center;
+}
+.hero .festival-wave,
+.hero .wave {
+  display: none;
+}
+
+.hero p {
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-top: 60px;
+}
+
+.hero h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 60px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-desc {
+  font-size: 12px;
+  line-height: 1.8;
+  font-weight: 300;
+  max-width: 700px;
+  margin: 20px auto 0;
+  color: rgba(255,255,255,0.9);
+}
+
+/* ================= BODY & NAVBAR ================= */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+  background-color: rgba(34, 2, 107, 0.4) !important;
+  backdrop-filter: blur(6px);
+}
+
+.navbar .nav-link {
+  color: white;
+  margin-left: 15px;
+}
+
+.navbar .navbar-brand {
+  color: white;
+  font-size: 24px;
+}
+
+.navbar i {
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.navbar i:hover {
+  color: #ddd;
+}
+
+/* ================= HERO EXTRAS ================= */
+.wave {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.wave svg {
+  width: 100%;
+  height: 120px;
+  display: block;
+}
+
+.play-btn {
+  width: 80px;
+  height: 80px;
+  background: white;
+  color: purple;
+  border-radius: 50%;
+  font-size: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  text-align: center;
+
+  position: absolute;
+  top: 75%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+.scroll-down {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 32px;
+  color: purple;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, 10px); }
+}
+
+/* ================= VIDEO MODAL ================= */
+.video-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.video-content,
+.vid {
+  position: relative;
+  width: 70%;
+  max-width: 900px;
+}
+
+.close-btn {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ================= DJ SECTION ================= */
+.dj-section {
+  background: white;
+}
+
+.image-box {
+  position: relative;
+  width: 350px;
+  height: 350px;
+  margin: auto;
+}
+
+.shape {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: rgba(128, 0, 255, 0.25);
+  transform: rotate(45deg);
+}
+
+.shape-1 { top: 50px; left: 80px; }
+.shape-2 { top: 140px; left: 20px; background: rgba(128,0,255,0.15); }
+.shape-3 { top: 140px; left: 180px; background: rgba(128,0,255,0.35); height:30vh; }
+
+.artist-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) translateX(20px) translateY(60px);
+}
+
+.artist-img img {
+  width: 180px;
+  display: block;
+  clip-path: polygon(0 0,100% 0,100% 85%,50% 100%,0 85%);
+}
+
+.dj-title {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.dj-text {
+  color: #666;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+.btn-purple {
+  background: #6a00ff;
+  color: white;
+  border-radius: 0;
+}
+
+/* ================= SERVICES ================= */
+.dj-services {
+  min-height: 100vh;
+  padding-top: 230px;
+}
+
+.image-side {
+  position: relative;
+  background: url("images/gansta.jpg") center/cover no-repeat;
+  min-height: 500px;
+}
+
+.play-btn1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: rgba(128,0,255,0.9);
+  color: white;
+  border-radius: 50%;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.services-side {
+  min-height: 100vh;
+}
+
+.service-box {
+  background: #6a00ff;
+  color: white;
+  padding: 50px 40px;
+  min-height: 50vh;
+}
+
+.service-box.dark {
+  background: #5800d6;
+}
+
+.icon {
+  font-size: 30px;
+}
+
+/* ================= TRACKS ================= */
+.latest-tracks {
+  background: #fff;
+  padding: 60px 0;
+}
+
+.track-scroll {
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.play-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid #7a3cff;
+  background: white;
+  color: #7a3cff;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.track-info {
+  flex: 1;
+}
+
+.track-info h6 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.track-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.progress {
+  flex: 1;
+  height: 4px;
+  background: #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.track-bar span {
+  font-size: 12px;
+  color: #777;
+  min-width: 40px;
+}
+
+.track-bar i {
+  font-size: 14px;
+  margin-left: 6px;
+}
+
+.btn-outline-purple {
+  border: 2px solid #7a3cff;
+  color: #7a3cff;
+  padding: 8px 18px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+.progress {
+  flex: 1;
+  height: 4px;
+  background: #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* THIS IS THE PURPLE PART */
+.progress-bar {
+  height: 100%;
+  width: 0%;              /* JS will update this */
+  background: #7a3cff;    /* purple */
+  border-radius: 10px;
+  transition: width 0.3s linear;
+}
+/* Progress bar container (grey) */
+.progress {
+  flex: 1;
+  height: 4px;
+  background: #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Purple moving bar */
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #7a3cff;
+  transition: width 0.2s linear;
+}
+.track-image {
+  height: 420px;
+  background: url("images/confe1.jpg") center/cover no-repeat;
+}
+.video-card {
+  width: 320px;
+  cursor: pointer;
+}
+
+.top-img {
+  width: 100%;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.video-thumb {
+  position: relative;
+}
+
+.video-thumb img {
+  width: 100%;
+  display: block;
+}
+
+.play-btn4 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  color: purple;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.video-modal video {
+  width: 80%;
+  max-width: 800px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+/* container card */
+.yt-card {
+  width: 380px;            /* makes it big like second image */
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  margin-left: 50px;
+  margin-top: 80px;
+}
+
+/* thumbnail wrapper */
+.yt-thumb {
+  position: relative;
+  width: 100%;
+  height: 220px;           /* same height for all */
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+/* image */
+.yt-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* SAME SIZE, no stretching */
+  display: block;
+}
+
+/* play button */
+.yt-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  color: purple;
+  font-size: 22px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* title */
+.yt-title {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 16px;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* FULL WIDTH FESTIVAL */
+.festival-section {
+  background: url("images/army.jpg") center / cover no-repeat;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+}
+
+/* DARK OVERLAY */
+.festival-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.festival-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.festival-title {
+  font-size: 48px;
+}
+
+.festival-subtitle {
+  letter-spacing: 3px;
+  margin: 15px 0 30px;
+}
+
+.festival-timer {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.festival-timer span {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.festival-timer small {
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.festival-btn {
+  background: #7a1cff;
+  border: none;
+  padding: 14px 32px;
+  color: white;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+/* WAVE */
+.festival-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: #2b0a52;
+  border-top-left-radius: 100% 40px;
+  border-top-right-radius: 100% 40px;
+}
+/* FORCE FULL WIDTH – KILLS LEFT & RIGHT GAP */
+.festival-section {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  
+  width: 100vw;   /* ✅ FULL SCREEN WIDTH */
+  min-height: 100vh;
+  overflow-x: hidden;
+
+}
+/* ===== YT CARDS SIDE BY SIDE CENTER ===== */
+.yt-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;
+  gap: 40px;                 /* space between cards */
+  flex-wrap: wrap;           /* responsive */
+  margin: 80px auto;
+}
+.footer {
+  width: 100%;
+  background: #2b0a52;
+  color: white;
+  padding: 80px 0 40px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-box {
+  flex: 1;
+}
+
+.footer-box.center {
+  text-align: center;
+}
+
+/* LEFT */
+.contact .item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.contact .icon {
+  width: 45px;
+  height: 45px;
+  background: white;
+  color: purple;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CENTER */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.socials span {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: white;
+  color: purple;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* RIGHT */
+.subscribe {
+  display: flex;
+  margin-top: 15px;
+}
+
+.subscribe input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+}
+
+.subscribe button {
+  background: #7a1cff;
+  color: white;
+  border: none;
+  padding: 0 18px;
+  cursor: pointer;
+}
+
+/* COPYRIGHT */
+.copyright {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.site-footer {
+  position: relative;
+  background: #2b0a4d;
+  color: white;
+  padding-top: 120px;
+}
+
+.footer-wave {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: #2b0a4d;
+  border-top-left-radius: 100% 100px;
+  border-top-right-radius: 100% 100px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.footer-box {
+  width: 30%;
+}
+
+.center {
+  text-align: center;
+}
+
+.socials span {
+  background: white;
+  color: #2b0a4d;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 5px;
+}
+
+.subscribe {
+  display: flex;
+}
+
+.subscribe input {
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.subscribe button {
+  background: purple;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+}
+
+.footer-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.copyright {
+  text-align: center;
+  padding-bottom: 20px;
+  opacity: 0.7;
+}
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  line-height: 0;
+  z-index: 5;
+}
+
+.wave svg {
+  display: block;
+  width: 100%;
+  height: 140px;
+}
+.hero {
+  position: relative;
+  overflow: visible; /* VERY IMPORTANT */
+}
+
+.wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+}
+
+.wave svg {
+  display: block;
+  width: 100%;
+  height: 140px;
+}
+.hero {
+  position: relative;
+  overflow: visible;   /* THIS IS THE KEY */
+}
